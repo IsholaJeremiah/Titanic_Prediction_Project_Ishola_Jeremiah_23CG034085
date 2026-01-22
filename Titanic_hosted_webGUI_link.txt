@@ -2,5 +2,5 @@ Name: Ishola Jeremiah
 Matric Number: 23CG034085
 Algorithm Used: Logistic Regression
 Model Persistence: Pickle
-Live URL: https://titanic-prediction-project-awa-emmanuel.onrender.com/
+Live URL: https://titanic-prediction-project-ishola.onrender.com
 GitHub Repo: https://github.com/IsholaJeremiah/Titanic_Prediction_Project_Ishola_Jeremiah_23CG034085
